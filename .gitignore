@@ -1,0 +1,16 @@
+/data/
+/models/
+/results/
+/logs/
+/.cache/
+/.venv/
+/.venv-qa/
+/LongMemEval/
+
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.safetensors
+*.gguf
